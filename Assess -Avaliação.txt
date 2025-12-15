@@ -1,0 +1,77 @@
+## Passo a Passo de Sucesso para Arquiteto AWS: Assess (Avaliação) no Dia a Dia
+
+Baseado nas documentações da pasta c-aws (Estrutura do AWS MAP, Melhores Práticas de Segurança AWS), este guia é um passo a passo simples para você, arquiteto AWS, trabalhar no dia a dia. Foca na fase Assess do MAP, abordando como avaliar ambientes de clientes, usar ferramentas e agentes, e garantir sucesso em migrações e segurança.
+
+### Por que o Assess é Crucial?
+No dia a dia, o Assess é o primeiro passo para entender o ambiente do cliente. Ele ajuda a criar planos realistas, evitar surpresas e demonstrar valor. Combine com segurança para proteger dados desde o início.
+
+### Passo 1: Prepare-se Antes de Abordar o Cliente
+Objetivo: Esteja pronto para conversar e coletar informações.
+
+Passos práticos:
+1. **Estude o cliente**: Pesquise sobre seu negócio, tamanho (médio/grande porte?), workloads (servidores, bancos, apps) e dores (custos altos, segurança fraca?).
+2. **Defina objetivos claros**: Foque em inventário, dependências, estratégia de migração (6Rs) e business case (ROI).
+3. **Reúna materiais**: Use slides simples sobre AWS MAP e benefícios (créditos, suporte).
+4. **Dica**: Como iniciante, pratique apresentações com colegas. Use o AWS Well-Architected Framework para guiar conversas.
+
+Resultado: Você entra confiante e profissional.
+
+### Passo 2: Aborde o Cliente de Forma Eficaz
+Objetivo: Ganhe confiança e acesso ao ambiente.
+
+Passos práticos:
+1. **Agende reuniões iniciais**: Explique o MAP – "Avaliamos seu ambiente gratuitamente e criamos um plano para migrar à AWS com economia e segurança".
+2. **Faça perguntas-chave**: "Quantos servidores vocês têm? Quais apps são críticas? Há preocupações com conformidade (ex: LGPD)?".
+3. **Demonstre valor**: Mostre exemplos de clientes similares que economizaram com AWS (use cases do site AWS).
+4. **Negocie acesso**: Peça permissão para instalar agentes de descoberta (sem impacto no ambiente).
+5. **Dica**: Seja empático – ouça dores como "data center caro" e ligue à soluções AWS. Para clientes grandes, envolva parceiros AWS MAP.
+
+Resultado: Cliente autoriza o assess e vê você como parceiro.
+
+### Passo 3: Execute o Inventário e Análise Técnica
+Objetivo: Colete dados precisos sobre o ambiente.
+
+Ferramentas e agentes a usar:
+1. **AWS Application Discovery Service**: Agente gratuito para descobrir servidores, apps e dependências. Instale no ambiente do cliente (VMware ou físico).
+2. **AWS Migration Evaluator**: Coleta dados de uso (CPU, memória) para estimar custos na AWS. Use agentes ou importação manual.
+3. **Ferramentas parceiras**: Matilda Cloud (Matilda Discover) – agentes de automação para inventário detalhado, integração com AWS.
+4. **Passos práticos**:
+   - Instale agentes em servidores-chave (não em todos para começar).
+   - Colete dados por 1-2 semanas.
+   - Analise dependências (ex: app A conecta ao banco B).
+5. **Dica**: Para segurança, garanta que agentes não exponham dados – use VPN ou acesso controlado. Combine com melhores práticas: criptografe dados coletados.
+
+Resultado: Mapa completo do ambiente (inventário, dependências).
+
+### Passo 4: Defina Estratégia e Business Case
+Objetivo: Crie um plano acionável.
+
+Passos práticos:
+1. **Avalie 6Rs**: Rehost (mover como está), Replatform (ajustar), Refactor (modernizar). Baseie em complexidade e urgência.
+2. **Calcule ROI**: Compare custos atuais (energia, manutenção) com AWS (usando Migration Evaluator). Inclua benefícios de segurança (redução de breaches).
+3. **Inclua segurança**: Aplique melhores práticas – sugira criptografia, IAM, monitoramento desde o início.
+4. **Ferramentas**: Use AWS Pricing Calculator para estimativas. Para conformidade, consulte AWS Artifact.
+5. **Dica**: Apresente o plano ao cliente com gráficos simples. Para dia a dia, documente tudo em um relatório (use templates AWS).
+
+Resultado: Plano aprovado, com cronograma e orçamento.
+
+### Passo 5: Monitore e Refine no Dia a Dia
+Objetivo: Mantenha o assess vivo durante o projeto.
+
+Passos práticos:
+1. **Acompanhe progresso**: Use AWS Migration Hub para dashboard de status.
+2. **Ajuste com feedback**: Reúna com cliente semanalmente para validar descobertas.
+3. **Integre segurança**: Execute scans iniciais com Amazon Inspector para vulnerabilidades.
+4. **Ferramentas contínuas**: CloudTrail para logs de assess, CloudWatch para alertas.
+5. **Dica**: Como arquiteto, documente lições aprendidas. Para clientes, sugira treinamentos AWS para equipe deles.
+
+Resultado: Assess evolui para Mobilize/Migrate sem interrupções.
+
+### Dicas Gerais para Sucesso no Dia a Dia
+- **Ferramentas essenciais**: Discovery Service, Migration Evaluator, Matilda (parceira).
+- **Agentes**: Sempre use agentes leves e reversíveis; explique ao cliente como remové-los.
+- **Segurança integrada**: Não esqueça – aplique IAM, criptografia e conformidade em tudo.
+- **Para clientes**: Seja transparente sobre custos (muitos gratuitos) e benefícios (escalabilidade, redução de 30-50% em custos).
+- **Como iniciante**: Comece com assess em ambientes pequenos; pratique no AWS Free Tier.
+
+Este passo a passo, baseado no MAP e melhores práticas de segurança, garante avaliações eficazes. Acesse docs.aws.amazon.com para mais detalhes. Boa sorte!

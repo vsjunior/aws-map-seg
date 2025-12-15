@@ -1,0 +1,161 @@
+
+
+##
+Programa de Aceleração da Migração (MAP)
+https://docs.aws.amazon.com/pt_br/migrationhub/latest/launchguide/map.html
+
+
+##
+Estrutura do AWS MAP (3 Fases)
+
+
+1️⃣ Assess (Avaliação)
+
+Objetivo: entender o ambiente atual.
+
+O que acontece:
+
+Inventário de servidores, bancos de dados e aplicações
+
+Análise de dependências entre sistemas
+
+Definição da estratégia de migração (6Rs: Rehost, Replatform, Refactor, etc.)
+
+Criação de business case (custos atuais × custos na AWS)
+
+Ferramentas comuns:
+
+
+
+AWS Application Discovery Service
+
+AWS Migration Evaluator
+
+📌 Resultado: plano detalhado de migração e estimativa de ROI.
+
+
+
+
+2️⃣ Mobilize (Preparação)
+
+Objetivo: preparar pessoas, processos e tecnologia.
+
+O que acontece:
+
+Criação do landing zone na AWS (segurança, redes, contas)
+
+Definição de padrões de arquitetura
+
+Treinamento das equipes
+
+Migração de aplicações piloto
+
+Criação do Migration Wave Plan (ondas de migração)
+
+📌 Resultado: ambiente AWS pronto e equipe preparada.
+
+
+
+
+3️⃣ Migrate & Modernize (Migração e Modernização)
+
+Objetivo: migrar em escala.
+
+
+O que acontece:
+
+Migração das aplicações em ondas
+
+Uso de ferramentas como:
+
+AWS Application Migration Service (MGN)
+
+AWS Database Migration Service (DMS)
+
+Modernização (containers, bancos gerenciados, serverless)
+
+Otimização de custos e performance
+
+📌 Resultado: workloads rodando na AWS, com ganhos de escala, segurança e custo.
+
+💰 Benefícios Financeiros do MAP
+
+Dependendo do caso, a AWS pode oferecer:
+
+💵 Créditos AWS para cobrir custos de migração
+
+🧑‍💼 Suporte técnico especializado
+
+🤝 Apoio de parceiros certificados AWS
+
+Ferramentas e boas práticas sem custo adicional
+
+Os incentivos dependem do tamanho e escopo da migração.
+
+👥 Quem pode participar?
+
+Empresas de médio e grande porte
+
+Ambientes com vários servidores ou aplicações
+
+Migrações estruturadas (não apenas workloads isolados)
+
+Normalmente via parceiro AWS MAP
+
+🧠 Exemplo simples
+
+Uma empresa com:
+
+200 servidores on-premises
+
+Alto custo de data center
+
+Com o MAP:
+
+Avalia o ambiente (Assess)
+
+Prepara a base AWS (Mobilize)
+
+Migra os sistemas em 6 meses (Migrate)
+
+Recebe créditos AWS e reduz custos operacionais
+
+
+
+
+📌 Resumo rápido
+Fase	O que entrega
+
+Assess	Business case e plano
+
+Mobilize	Ambiente e equipe prontos
+
+Migrate	Sistemas migrados
+
+
+
+
+
+
+Se quiser, posso:
+
+Explicar como entrar no MAP
+
+Mostrar exemplo de cronograma
+
+Comparar MAP × migração tradicional
+
+Explicar os 6Rs da migração
+
+É só dizer 👍
+
+
+
+
+##
+ferramenta de migração parceira da AWS
+Matilda" refere-se à Matilda Cloud, uma plataforma de automação e migração que é parceira da AWS. Ela oferece ferramentas, como o Matilda Discover, que funcionam como coletores (ou agentes de descoberta) para avaliar e planejar a migração de workloads para a AWS.
+
+
+
+

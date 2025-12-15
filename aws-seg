@@ -1,0 +1,78 @@
+## Guia Simples de Segurança AWS para Iniciantes
+
+Olá, novo arquiteto AWS! Este guia é baseado nas melhores práticas de segurança da AWS, inspirado no curso "Visão geral das melhores práticas de segurança da AWS". Ele explica passo a passo como implementar segurança na AWS de forma prática, para você começar "mão na massa". Vamos focar em ações simples e essenciais.
+
+### O que é Segurança na AWS?
+A AWS prioriza segurança em tudo. Você, como arquiteto, deve proteger dados, recursos e usuários. Comece entendendo que segurança é responsabilidade de todos: AWS cuida da infraestrutura, você cuida das aplicações e dados.
+
+### Passo 1: Entenda o Modelo de Responsabilidade Compartilhada
+Objetivo: Saiba quem faz o quê na segurança.
+
+Passos práticos:
+1. **AWS é responsável pela segurança da nuvem**: Infraestrutura física, redes, hardware. Você não precisa se preocupar com isso.
+2. **Você é responsável pela segurança na nuvem**: Configure usuários, permissões, criptografia e monitoramento.
+3. **Aplique na prática**: Ao criar uma conta AWS, habilite MFA (autenticação multifator) para o root user imediatamente.
+4. **Dica**: Use o AWS Well-Architected Framework – pilar Segurança – para revisar suas decisões.
+
+Resultado: Você sabe dividir responsabilidades e evita erros comuns.
+
+### Passo 2: Use Estruturas e Padrões de Segurança
+Objetivo: Adote padrões comprovados para proteger recursos.
+
+Passos práticos:
+1. **Princípio do menor privilégio**: Dê apenas as permissões necessárias. Use IAM (Identity and Access Management) para criar roles e policies.
+2. **Separação de ambientes**: Use contas separadas para dev, staging e prod via AWS Organizations.
+3. **Criptografia**: Ative criptografia em repouso (S3, RDS) e em trânsito (usando HTTPS/SSL).
+4. **Exemplo prático**: Crie um usuário IAM para você mesmo, com acesso apenas ao EC2, e teste lançando uma instância.
+5. **Dica**: Siga o AWS Security Reference Architecture para padrões comuns.
+
+Resultado: Seus recursos estão protegidos por design.
+
+### Passo 3: Implante Práticas Recomendadas de Segurança
+Objetivo: Aplique segurança no dia a dia.
+
+Passos práticos:
+1. **Monitore logs**: Use CloudTrail para auditar ações e CloudWatch para alertas.
+2. **Gerencie vulnerabilidades**: Execute scans com Amazon Inspector em EC2 e ECR para containers.
+3. **Proteja redes**: Configure Security Groups e NACLs para bloquear tráfego indesejado. Use VPCs isoladas.
+4. **Backup e recuperação**: Ative backups automáticos no RDS e use AWS Backup para tudo.
+5. **Exemplo prático**: Lance um EC2, configure um Security Group permitindo apenas SSH de seu IP, e monitore com CloudWatch.
+6. **Dica**: Use AWS Config para verificar conformidade automática com regras de segurança.
+
+Resultado: Você detecta e responde a ameaças rapidamente.
+
+### Passo 4: Garanta Conformidade na AWS
+Objetivo: Atenda regulamentações e padrões.
+
+Passos práticos:
+1. **Conheça os padrões**: Para saúde (HIPAA), finanças (PCI DSS), governo (FedRAMP), etc.
+2. **Use serviços AWS**: AWS Artifact para documentos de conformidade, Macie para dados sensíveis.
+3. **Auditorias**: Execute auditorias com AWS Audit Manager.
+4. **Exemplo prático**: Se sua app lida com dados pessoais, ative criptografia e use Macie para detectar exposições.
+5. **Dica**: Comece com o básico – certifique-se de que tudo está criptografado e auditado.
+
+Resultado: Sua arquitetura atende leis e ganha confiança de clientes.
+
+### Passo 5: Teste e Melhore Continuamente
+Objetivo: Valide e evolua a segurança.
+
+Passos práticos:
+1. **Teste conhecimento**: Faça o quiz no final do curso AWS mencionado.
+2. **Simule ataques**: Use AWS Penetration Testing para testes éticos.
+3. **Atualize-se**: Monitore o blog AWS Security e faça treinamentos no AWS Skill Builder.
+4. **Exemplo prático**: Execute um scan com Inspector em uma instância e corrija vulnerabilidades encontradas.
+5. **Dica**: Segurança é contínua – revise mensalmente.
+
+Resultado: Você se torna um arquiteto seguro e confiante.
+
+### Benefícios Práticos
+- **Proteção**: Reduza riscos de breaches.
+- **Conformidade**: Evite multas.
+- **Ferramentas**: Muitas são gratuitas ou de baixo custo.
+
+### Dicas Finais para Iniciantes
+- Sempre habilite MFA.
+- Comece pequeno: Proteja uma VPC antes de escalar.
+- Leia o curso completo: https://skillbuilder.aws/learn/JDENZUBGWD/aws-security-best-practices-overview-portugus/AC5QUM3US5
+
+Pronto para proteger a nuvem? Boa sorte na sua jornada AWS!

@@ -1,0 +1,28 @@
+
+##
+Melhores práticas de segurança da AWS: Visão geral (Português)
+https://skillbuilder.aws/learn/JDENZUBGWD/aws-security-best-practices-overview-portugus/AC5QUM3US5
+
+
+Visão geral das melhores práticas de segurança da AWS (em português)
+Começar
+
+Como usar este curso
+
+Introdução do curso
+
+VISÃO GERAL DA SEGURANÇA DA AWS
+Modelo de responsabilidade compartilhada
+
+Estruturas e padrões
+
+Implantação de práticas recomendadas de segurança
+
+Conformidade na AWS
+
+O que vem por aí
+
+Teste o seu conhecimento
+
+CONCLUSÃO
+Resumo do curso

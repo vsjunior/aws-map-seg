@@ -1,0 +1,61 @@
+## Guia Simples do AWS Migration Acceleration Program (MAP) para Iniciantes
+
+Olá, novo arquiteto AWS! Este guia é baseado no Programa de Aceleração da Migração (MAP) da AWS. Ele explica passo a passo como migrar workloads para a AWS de forma estruturada. Vamos dividir em fases práticas para você começar "mão na massa".
+
+### O que é o AWS MAP?
+O MAP é um programa da AWS para acelerar migrações de servidores, bancos de dados e aplicações para a nuvem. Ele oferece suporte técnico, créditos AWS e ferramentas gratuitas. É dividido em 3 fases principais: Assess, Mobilize e Migrate & Modernize.
+
+### Passo 1: Assess (Avaliação) - Entenda seu Ambiente Atual
+Objetivo: Faça um inventário completo do que você tem hoje.
+
+Passos práticos:
+1. **Liste todos os servidores, bancos de dados e aplicações**: Use ferramentas como AWS Application Discovery Service para descobrir automaticamente o que roda no seu data center.
+2. **Analise dependências**: Veja como os sistemas se conectam (ex: app A depende do banco B).
+3. **Defina a estratégia de migração**: Escolha entre os 6Rs (Rehost = mover como está; Replatform = ajustar um pouco; Refactor = modernizar).
+4. **Crie um business case**: Compare custos atuais (energia, manutenção) com custos na AWS. Use o AWS Migration Evaluator para estimativas.
+5. **Resultado esperado**: Um plano detalhado com ROI (retorno sobre investimento) e cronograma.
+
+Dica para iniciantes: Comece pequeno – teste o Discovery Service em um servidor piloto.
+
+### Passo 2: Mobilize (Preparação) - Prepare Tudo para Migrar
+Objetivo: Configure a AWS e treine a equipe.
+
+Passos práticos:
+1. **Crie um Landing Zone**: Configure contas AWS seguras com VPCs, subnets, IAM roles e políticas de segurança. Use AWS Control Tower para automatizar.
+2. **Defina padrões de arquitetura**: Decida como organizar recursos (ex: usar tags para custo, regiões para latência).
+3. **Treine a equipe**: Faça cursos gratuitos no AWS Skill Builder sobre EC2, S3, VPC.
+4. **Migre um piloto**: Escolha uma app simples e teste a migração usando AWS Application Migration Service (MGN).
+5. **Planeje ondas de migração**: Divida a migração em grupos (ex: primeiro os bancos, depois as apps críticas).
+6. **Resultado esperado**: Ambiente AWS pronto, equipe treinada e um plano de ondas.
+
+Dica para iniciantes: Use o AWS Well-Architected Framework para revisar sua arquitetura inicial.
+
+### Passo 3: Migrate & Modernize (Migração e Modernização) - Execute em Escala
+Objetivo: Mova tudo para a AWS e melhore.
+
+Passos práticos:
+1. **Migre em ondas**: Comece com apps não críticas. Use MGN para servidores e DMS para bancos de dados.
+2. **Monitore o progresso**: Use AWS Migration Hub para acompanhar status e resolver problemas.
+3. **Modernize**: Após migrar, transforme em containers (ECS), serverless (Lambda) ou bancos gerenciados (RDS).
+4. **Otimize custos**: Use AWS Cost Explorer para identificar desperdícios e ajustar (ex: Reserved Instances).
+5. **Teste e valide**: Execute testes de performance e segurança após cada onda.
+6. **Resultado esperado**: Todos os workloads na AWS, com melhor segurança, escalabilidade e redução de custos.
+
+Dica para iniciantes: Comece com Rehost para ganhar confiança, depois modernize gradualmente.
+
+### Benefícios Práticos para Você
+- **Créditos AWS**: Até milhões em créditos para cobrir custos.
+- **Suporte**: Parceiros certificados ajudam gratuitamente.
+- **Ferramentas**: Tudo integrado na AWS Console.
+
+### Quem Pode Participar?
+- Empresas médias/grandes com muitos servidores.
+- Via parceiro AWS MAP (não direto).
+
+### Exemplo Rápido
+Empresa com 200 servidores e alto custo de data center:
+- Assess: Avalia em 1 mês, economiza R$ 500k/ano.
+- Mobilize: Prepara em 2 meses.
+- Migrate: Migra em 6 meses, ganha escalabilidade.
+
+Pronto para começar? Acesse https://aws.amazon.com/migration-acceleration-program/ e fale com um parceiro. Boa sorte na sua jornada AWS!
